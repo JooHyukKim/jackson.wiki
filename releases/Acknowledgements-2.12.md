@@ -1,6 +1,6 @@
 ## Acknowledgments for Jackson 2.12 release
 
-This page outlines some of contributors that contributed to [Jackson 2.12](releases/Jackson-Release-2.12.md): it is not an exhaustive list but summarizes some of larger features. List is no almost certainly incomplete (apologies to anyone whose contribution is accidentally left out) as well as subjective -- no feature is insignificant, and omission from here (intentional or accidental) is not meant as value judgment.
+This page outlines some of contributors that contributed to [Jackson 2.12](Jackson-Release-2.12.md): it is not an exhaustive list but summarizes some of larger features. List is no almost certainly incomplete (apologies to anyone whose contribution is accidentally left out) as well as subjective -- no feature is insignificant, and omission from here (intentional or accidental) is not meant as value judgment.
 
 ###  Module maintainers
 

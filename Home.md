@@ -2,11 +2,11 @@ This is the portal project for Jackson data processor.
 
 See [project README](../../jackson) for links, like:
 
-* [[Releases]](releases/Jackson-Releases.md) : release notes per minor version
+* [[Releases]] : release notes per minor version
 * [[FAQ]]
-* [Issues for New Contributors](Issues-For-New-Contributors) is a Wiki page with links to "New Contributor Friendly" issues 
-* [Security]
-    * [Criteria for Polymorphic Deser Vuln report acceptance](Jackson-Polymorphic-Deserialization-CVE-Criteria)
+* [[Contributing]]
+* [[Security]]
+    * [Criteria for Polymorphic Deser Vuln report acceptance](security/Jackson-Polymorphic-Deserialization-CVE-Criteria.md)
 
 Actual documentation is mostly found from [Jackson Docs](../../jackson-docs) project (and ones that are not are linked from there).
 

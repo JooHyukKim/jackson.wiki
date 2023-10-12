@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [[Home]]
-- [[Releases]](releases/Jackson-Releases.md)
+- [[Releases]]
 - [[FAQ]]
 - [[Issues-For-New-Contributors]]
 - [[Security]]
