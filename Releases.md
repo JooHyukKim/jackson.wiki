@@ -115,7 +115,7 @@ For full listing of all old releases, check out [Old Jackson Wiki](http://wiki.f
 are quick links for convenience (note -- for notes on patch versions, go to major version notes, follow links from
 there)
 
-### Jackson 1.x:
+### Jackson 1.x
 
 * [[JacksonRelease1.9]]
 * [[JacksonRelease1.8]]
