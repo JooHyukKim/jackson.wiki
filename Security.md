@@ -1,3 +1,3 @@
 # Jackson Project Security Information
 
-- [[Jackson-Polymorphic-Deserialization-CVE-Criteria.md]]
+- [[Jackson-Polymorphic-Deserialization-CVE-Criteria]]
