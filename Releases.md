@@ -9,9 +9,9 @@
 
 These are branches for which new releases are planned.
 
-* [[Jackson-Release-2.15.md]] : open branch (2.15 was released in April 2023)
-* [[Jackson-Release-2.14.md]] : open branch (2.14 was released in November 2022)
-* [[Jackson-Release-2.13.md]] : nominally open branch: 2.13.5 likely the last full patch set; micro-patches possible
+* [[Jackson-Release-2.15]] : open branch (2.15 was released in April 2023)
+* [[Jackson-Release-2.14]] : open branch (2.14 was released in November 2022)
+* [[Jackson-Release-2.13]] : nominally open branch: 2.13.5 likely the last full patch set; micro-patches possible
     * Last branch where JDK 6 is baseline for streaming `jackson-core`
     * Last branch for Android SDK 21+ (SDK 26 minimum for 2.14)
     * To be closed no earlier than end of 2023 (after 2.16.0 release)
@@ -21,16 +21,16 @@ These are branches for which new releases are planned.
 These are branches for which new releases are no longer planned: it is possible that in some rare cases micro-patches of
 components might get released.
 
-* [[Jackson-Release-2.12.md]] : Closed on 2022-04 when 2.15.0 released
-* [[Jackson-Release-2.11.md]] : Closed on 2022-11 when 2.14.0 released
-* [[Jackson-Release-2.10.md]] : Closed on 2021-09-30 when `2.13.0` was released
-* [Jackson-Release-2.9.md]] : Closed on 2021-01-06 after release of `jackson-databind` micro-patch `2.9.10.8`
-* [Jackson-Release-2.8.md]]
-* [Jackson-Release-2.7.md]]
-* [Jackson-Release-2.6.md]]
-* [Jackson-Release-2.5.md]]
-* [Jackson-Release-2.4.md]]
-* [Jackson-Release-2.3.md]]
+* [[Jackson-Release-2.12]] : Closed on 2022-04 when 2.15.0 released
+* [[Jackson-Release-2.11]] : Closed on 2022-11 when 2.14.0 released
+* [[Jackson-Release-2.10]] : Closed on 2021-09-30 when `2.13.0` was released
+* [Jackson-Release-2.9]] : Closed on 2021-01-06 after release of `jackson-databind` micro-patch `2.9.10.8`
+* [Jackson-Release-2.8]]
+* [Jackson-Release-2.7]]
+* [Jackson-Release-2.6]]
+* [Jackson-Release-2.5]]
+* [Jackson-Release-2.4]]
+* [Jackson-Release-2.3]]
 * [2.2]
 * [2.1]
 * [2.0]
