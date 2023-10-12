@@ -24,13 +24,13 @@ components might get released.
 * [[Jackson-Release-2.12]] : Closed on 2022-04 when 2.15.0 released
 * [[Jackson-Release-2.11]] : Closed on 2022-11 when 2.14.0 released
 * [[Jackson-Release-2.10]] : Closed on 2021-09-30 when `2.13.0` was released
-* [Jackson-Release-2.9]] : Closed on 2021-01-06 after release of `jackson-databind` micro-patch `2.9.10.8`
-* [Jackson-Release-2.8]]
-* [Jackson-Release-2.7]]
-* [Jackson-Release-2.6]]
-* [Jackson-Release-2.5]]
-* [Jackson-Release-2.4]]
-* [Jackson-Release-2.3]]
+* [[Jackson-Release-2.9]] : Closed on 2021-01-06 after release of `jackson-databind` micro-patch `2.9.10.8`
+* [[Jackson-Release-2.8]]
+* [[Jackson-Release-2.7]]
+* [[Jackson-Release-2.6]]
+* [[Jackson-Release-2.5]]
+* [[Jackson-Release-2.4]]
+* [[Jackson-Release-2.3]]
 * [2.2]
 * [2.1]
 * [2.0]
