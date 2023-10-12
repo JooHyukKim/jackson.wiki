@@ -2,7 +2,7 @@ This is the portal project for Jackson data processor.
 
 See [project README](../../jackson) for links, like:
 
-* [Releases](releases/Jackson-Releases.md) : release notes per minor version
+* [[Releases]](releases/Jackson-Releases.md) : release notes per minor version
 * [[FAQ]]
 * [Issues for New Contributors](Issues-For-New-Contributors) is a Wiki page with links to "New Contributor Friendly" issues 
 * [Security]
