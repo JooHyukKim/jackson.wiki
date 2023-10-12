@@ -1,6 +1,6 @@
 This is the portal project for Jackson data processor.
 
-**Table Of Contents**
+## Table Of Contents
 
 - [[Home]]
 - [[Releases]]
