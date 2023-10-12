@@ -3,5 +3,5 @@
 - [[Home]]
 - [[Releases]]
 - [[FAQ]]
-- [[Issues-For-New-Contributors]]
+- [[Contribution]]
 - [[Security]]
