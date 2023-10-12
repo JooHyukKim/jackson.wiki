@@ -1,8 +1,8 @@
-[Jackson Version](../Releases.md) 2.12 was released on November 28, 2020: two release candidates (`2.12.0-rc1`, `2.12.0-rc2`) were released prior to the final 2.12.0.
+[Jackson Version](Releases.md) 2.12 was released on November 28, 2020: two release candidates (`2.12.0-rc1`, `2.12.0-rc2`) were released prior to the final 2.12.0.
 
 This wiki page gives a list of links to all changes (with brief descriptions) included.
 
-Aside from detailed change notes below, there is a separate [2.12 Acknowledgements](Acknowledgements-2.12) page for special thanks.
+Aside from detailed change notes below, there is a separate [2.12 Acknowledgements](Acknowledgements-2.12.md) page for special thanks.
 
 ## Status
 

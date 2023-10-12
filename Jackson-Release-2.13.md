@@ -1,4 +1,4 @@
-[Jackson Version](../Releases.md) 2.13 was released on September 30, 2021. Two release candidates (2.13.0-rc1, 2.13.0-rc2) were released prior to the final 2.13.0.
+[Jackson Version](Releases.md) 2.13 was released on September 30, 2021. Two release candidates (2.13.0-rc1, 2.13.0-rc2) were released prior to the final 2.13.0.
 
 This wiki page gives a list of links to all changes (with brief descriptions) that were included.
 

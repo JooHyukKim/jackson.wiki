@@ -1,4 +1,4 @@
-[Jackson Version](../Releases.md) 2.16 development started in May 2023, after release of [2.15](Jackson-Release-2.15.md).
+[Jackson Version](Releases.md) 2.16 development started in May 2023, after release of [2.15](Jackson-Release-2.15.md).
 
 This wiki page gives a list of links to all changes (with brief descriptions) that will be included, as well as about plans for bigger changes.
 
