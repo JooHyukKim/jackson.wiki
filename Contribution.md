@@ -4,5 +4,5 @@ This is a Wiki page containing information about contributing to Jackson project
 
 ## Table of Contents
 
-- ["New Contributor Friendly" issues](contributing/Issues-For-New-Contributors.md)
+- [[Issues-For-New-Contributors]]
 - [Contribution Guidelines](../../CONTRIBUTING.md)
